@@ -1,0 +1,1 @@
+{"bundle":"t001_proc_report","source_file":"proc report.sas","source_blob_sha":"0ab7fef920b598679deaef2dad5b6179c66aebcc","source_commit":"e04da7da508a328df9d4cc657e197fc800ef57ce","notes":"Five PROC REPORT examples (plain columns, ORDER, GROUP, ANALYSIS MEAN) on sashelp.baseball; script byte-identical to upstream, only a row-cap autoexec added."}
